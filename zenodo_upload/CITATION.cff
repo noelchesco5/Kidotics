@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Kidotics v0.1.0: Nine-Hour Modular Coordinates, Zero Observation, and Prefix Limits"
+version: "0.1.0"
+date-released: "2026-12-15"
+url: "https://github.com/noelchesco5/Kidotics"
+repository-code: "https://github.com/noelchesco5/Kidotics"
+license: Apache-2.0
+authors:
+  - family-names: "Mwalongo"
+    given-names: "Emmanuel Chesco"
+    orcid: ""
+keywords:
+  - number-theory
+  - modular-arithmetic
+  - casting-out-nines
+  - digital-root
+  - lean-4
+  - formal-verification
+abstract: |
+  Kidotics v0.1.0 presents a foundational, machine-checked study of positive
+  integer representation via the nine-hour modular coordinate bijection
+  N = 9(A - 1) + K on {1..9} x Z_{>=1}, digital-root homomorphisms under
+  addition and multiplication modulo 9, structural separation between a zero
+  observational readout and underlying coordinate state, and the exact 9^d
+  pigeonhole collision law governing fixed-depth prefix representations.
+  All eight core theorems are proved in Lean 4.32.0 core with zero Mathlib
+  dependencies and zero sorryAx, accompanied by a dependency-free Python
+  verification suite and interactive browser proofs.

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Kidotics KLOGO Dark Emblem">
+  <defs>
+    <linearGradient id="cobaltDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="vermilionDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F87171" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#0F172A" stroke="#1E293B" stroke-width="4" />
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 8" />
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#334155" stroke-width="2.5" />
+  <line x1="256" y1="54" x2="256" y2="82" stroke="#F87171" stroke-width="8" stroke-linecap="round" />
+  <circle cx="256" cy="44" r="7" fill="#F87171" />
+  <line x1="364" y1="127" x2="350" y2="144" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+  <line x1="421" y1="227" x2="399" y2="231" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+  <line x1="402" y1="340" x2="383" y2="329" stroke="#60A5FA" stroke-width="6" stroke-linecap="round" />
+  <line x1="313" y1="414" x2="306" y2="393" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+  <line x1="199" y1="414" x2="206" y2="393" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+  <line x1="110" y1="340" x2="129" y2="329" stroke="#60A5FA" stroke-width="6" stroke-linecap="round" />
+  <line x1="91" y1="227" x2="113" y2="231" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+  <line x1="148" y1="127" x2="162" y2="144" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+
+  <line x1="190" y1="146" x2="190" y2="366" stroke="#F8FAFC" stroke-width="30" stroke-linecap="round" />
+  <line x1="196" y1="262" x2="336" y2="152" stroke="url(#cobaltDark)" stroke-width="28" stroke-linecap="round" />
+  <line x1="230" y1="236" x2="342" y2="364" stroke="url(#vermilionDark)" stroke-width="28" stroke-linecap="round" />
+
+  <circle cx="196" cy="256" r="19" fill="#0F172A" stroke="#F8FAFC" stroke-width="7" />
+  <circle cx="196" cy="256" r="5" fill="#60A5FA" />
+</svg>

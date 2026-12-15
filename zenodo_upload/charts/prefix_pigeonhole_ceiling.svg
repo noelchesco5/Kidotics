@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" width="820" height="450">
+<rect width="100%" height="100%" fill="#FAFAF9" rx="16" />
+<text x="36" y="42" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#0F172A">Prefix Pigeonhole Limit: Distinct Prefixes Saturate at 9^d</text>
+<text x="36" y="66" font-family="system-ui, sans-serif" font-size="13" fill="#475569">Tested up to N = 1,000: N + 9^d * j always hits the exact same prefix as N (0 exceptions).</text>
+<rect x="36" y="84" width="460" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1" />
+<line x1="52" y1="101" x2="80" y2="101" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="5 3" />
+<text x="88" y="105" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Ceiling 9^d states</text>
+<rect x="218" y="95" width="20" height="12" rx="2" fill="#1D4ED8" />
+<text x="246" y="105" font-family="system-ui, sans-serif" font-size="11.5" fill="#334155">Distinct prefixes in 1..1,000</text>
+<rect x="80" y="155.0" width="64" height="210.0" rx="6" fill="#E2E8F0" />
+<rect x="158" y="363.1" width="64" height="1.9" rx="6" fill="#1D4ED8" />
+<line x1="74" y1="363.1" x2="228" y2="363.1" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="5 3" />
+<text x="112" y="147.0" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" fill="#475569">1,000 ints</text>
+<text x="190" y="353.1" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" font-weight="700" fill="#1D4ED8">9 max</text>
+<text x="151" y="389" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Depth d = 1</text>
+<text x="151" y="409" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" fill="#DC2626">Hit: 1 vs 10 (gap 9)</text>
+<rect x="326" y="155.0" width="64" height="210.0" rx="6" fill="#E2E8F0" />
+<rect x="404" y="348.0" width="64" height="17.0" rx="6" fill="#1D4ED8" />
+<line x1="320" y1="348.0" x2="474" y2="348.0" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="5 3" />
+<text x="358" y="147.0" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" fill="#475569">1,000 ints</text>
+<text x="436" y="338.0" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" font-weight="700" fill="#1D4ED8">81 max</text>
+<text x="397" y="389" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Depth d = 2</text>
+<text x="397" y="409" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" fill="#DC2626">Hit: 1 vs 82 (gap 81)</text>
+<rect x="572" y="155.0" width="64" height="210.0" rx="6" fill="#E2E8F0" />
+<rect x="650" y="211.9" width="64" height="153.1" rx="6" fill="#1D4ED8" />
+<line x1="566" y1="211.9" x2="720" y2="211.9" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="5 3" />
+<text x="604" y="147.0" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" fill="#475569">1,000 ints</text>
+<text x="682" y="201.9" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" font-weight="700" fill="#1D4ED8">729 max</text>
+<text x="643" y="389" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Depth d = 3</text>
+<text x="643" y="409" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="11" fill="#DC2626">Hit: 1 vs 730 (gap 729)</text>
+<line x1="48" y1="365" x2="770" y2="365" stroke="#0F172A" stroke-width="1.5" />
+</svg>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kidotics v0.1.0 : Nine-Hour Coordinates, Zero Observation, and Prefix Limits</title>
+  <link rel="icon" type="image/svg+xml" href="assets/klogo.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img src="assets/klogo.svg" alt="Kidotics logo" />
+        <span class="brand-title">Kidotics</span>
+        <span class="brand-tag">v0.1.0</span>
+      </a>
+      <div class="depth-switch" role="group" aria-label="Reading depth">
+        <button type="button" class="depth-btn active" data-depth="simple">Simple Story</button>
+        <button type="button" class="depth-btn" data-depth="principles">First Principles</button>
+        <button type="button" class="depth-btn" data-depth="formal">Lean 4 Proofs</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">First Principles Number Representation | Lean 4.32.0 Core</p>
+        <h1>Why Do We Count From One to Ten?</h1>
+        <p class="lead">
+          Look closely at the moment ten arrives and zero walks onto the page.
+          Zero looks like empty space, yet it marks a completed turn of the cycle.
+          Hold that zero observation, and follow what happens when counting wraps around nine hours instead.
+        </p>
+        <div class="formula-banner">N = 9(A - 1) + K ,   K in {1..9} ,   A &gt;= 1</div>
+        <div class="cta-row">
+          <a class="btn primary" href="#clock-lab">Try the Nine-Hour Clock</a>
+          <a class="btn" href="#lean-ledger">Lean 4 Axiom Audit</a>
+          <a class="btn" href="https://github.com/noelchesco5/Kidotics">Source Repository</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/klogo.svg" alt="Kidotics Nine-Hour Clock emblem" />
+        <span class="caption-mono">8 machine-checked Lean 4 theorems | 0 sorryAx</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>1. An Evening Question and a Short History of Zero</h2>
+      <p>
+        Ten years ago, on a quiet evening much like this one, I found myself staring at ordinary counting:
+        one, two, three, up to nine, and then ten. We treat ten as obvious only because human hands hold ten fingers.
+        When ten lands, we reuse zero beside one to mark a finished bundle, yet we rarely stop to ask whether zero is telling us
+        <em>there is nothing here</em> or <em>a hidden lap just rolled over</em>.
+      </p>
+      <div class="timeline">
+        <article class="card">
+          <h3>Tally Marks and Ten Fingers</h3>
+          <p>Early notches and Roman numerals counted forward symbol by symbol (<code>I..IX, X</code>) without needing a zero glyph.</p>
+        </article>
+        <article class="card">
+          <h3>Babylonian Empty Space</h3>
+          <p>Positional clay tables left a blank wedge gap so <code>61</code> did not look like <code>3601</code>, treating zero purely as a spacer.</p>
+        </article>
+        <article class="card">
+          <h3>Brahmagupta (628 CE)</h3>
+          <p><em>Brahmasphutasiddhanta</em> elevated zero to an explicit mathematical quantity with laws, balance, and persistent identity.</p>
+        </article>
+        <article class="card">
+          <h3>Fibonacci and Casting Out Nines</h3>
+          <p><em>Liber Abaci</em> (1202) carried modular 9 verification across Europe: shrink huge totals into <code>{1..9}</code> without erasing multiples of 9.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="clock-lab">
+      <h2>2. Interactive Lab: Nine-Hour Clock and Zero Observation</h2>
+      <div class="depth-note" id="clock-depth-note"></div>
+      <div class="lab-grid">
+        <div class="controls">
+          <label class="field">
+            Positive integer N
+            <input type="number" id="clock-n" min="1" max="9999999" value="10" />
+          </label>
+          <div class="preset-row">
+            <button type="button" class="pill-btn clock-preset" data-val="9">N = 9</button>
+            <button type="button" class="pill-btn clock-preset" data-val="10">N = 10</button>
+            <button type="button" class="pill-btn clock-preset" data-val="18">N = 18</button>
+            <button type="button" class="pill-btn clock-preset" data-val="82">N = 82</button>
+            <button type="button" class="pill-btn clock-preset" data-val="2026">N = 2026</button>
+          </div>
+          <button type="button" class="btn" id="obs-toggle">Observation: Active (click to mute to 0)</button>
+          <div class="readout-box" id="clock-readout">
+            <div>Input N: <strong id="res-n">10</strong></div>
+            <div>Coordinates: <strong id="res-ka">(K = 1, A = 2)</strong></div>
+            <div>Exact Identity: <strong id="res-eq">9 * (2 - 1) + 1 = 10</strong></div>
+            <div>Recursive 1..9 Digits: <strong id="res-digits">[1, 2]</strong></div>
+            <div>State: <strong id="res-obs">observed = true</strong></div>
+          </div>
+        </div>
+        <div class="svg-stage">
+          <svg id="interactive-clock-svg" viewBox="0 0 360 360" aria-label="Interactive Nine-Hour Clock"></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. Interactive Lab: Digital Roots and Prefix Collision Ceiling</h2>
+      <div class="two-col">
+        <div>
+          <h3>Casting Out Nines Conservation</h3>
+          <div class="depth-note" id="hom-depth-note"></div>
+          <div class="controls">
+            <label class="field">x <input type="number" id="hom-x" min="1" value="124" /></label>
+            <label class="field">y <input type="number" id="hom-y" min="1" value="37" /></label>
+            <div class="readout-box" id="hom-readout"></div>
+          </div>
+        </div>
+        <div>
+          <h3>Fixed-Depth Prefix Ceiling (9^d)</h3>
+          <div class="depth-note" id="prefix-depth-note"></div>
+          <div class="controls">
+            <label class="field">Base integer n <input type="number" id="pref-n" min="1" value="1" /></label>
+            <label class="field">
+              Prefix depth d
+              <select id="pref-d">
+                <option value="1">d = 1 (ceiling 9^1 = 9)</option>
+                <option value="2" selected>d = 2 (ceiling 9^2 = 81)</option>
+                <option value="3">d = 3 (ceiling 9^3 = 729)</option>
+              </select>
+            </label>
+            <label class="field">Lap shift j <input type="number" id="pref-j" min="1" value="1" /></label>
+            <div class="readout-box" id="pref-readout"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>4. Verified Charts and Figures</h2>
+      <div class="figure-grid">
+        <figure class="figure-card">
+          <img src="charts/nine_hour_clock_spiral.svg" alt="Nine-Hour Clock Spiral Chart" />
+          <figcaption><strong>Figure 1:</strong> Laps <code>A = 1..4</code> across spokes <code>K = 1..9</code>. Multiples of 9 climb vertically along the vermilion apex without introducing a zero spoke.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="charts/digital_root_table.svg" alt="Multiplication Cayley Table Modulo 9" />
+          <figcaption><strong>Figure 2:</strong> Multiplicative structure on <code>{1..9}</code> verified over 62,500 pairs. Every factor of 3 collapses toward <code>K in {3, 6, 9}</code> while units permute cleanly.</figcaption>
+        </figure>
+        <figure class="figure-card">
+          <img src="charts/prefix_pigeonhole_ceiling.svg" alt="Fixed-Depth Prefix Pigeonhole Chart" />
+          <figcaption><strong>Figure 3:</strong> Distinct length-<code>d</code> prefixes cap out at <code>9^d</code> over <code>N = 1..1,000</code>, forcing exact collisions at every shift <code>n + 9^d * j</code>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="lean-ledger">
+      <h2>5. Lean 4.32.0 Core Verification Ledger</h2>
+      <p>Compiled cleanly with zero Mathlib and zero <code>sorryAx</code> via <code>lean/check.ps1</code>.</p>
+      <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Theorem Symbol</th>
+            <th>Statement Summary</th>
+            <th>Axioms Printed</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>Kidotic.V1.t1_decomp</code></td><td><code>n = 9 * (aVal n - 1) + kVal n</code></td><td><code>[propext, Quot.sound]</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.encode_injective</code></td><td>Coordinates <code>(K, A)</code> uniquely determine <code>N</code></td><td><code>[propext, Quot.sound]</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.encode_surjective</code></td><td>Every <code>N >= 1</code> hits some <code>(K, A)</code></td><td><code>[propext, Quot.sound]</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.kVal_add</code></td><td><code>K(x + y) = K(K(x) + K(y))</code></td><td><code>[propext, Quot.sound]</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.kVal_mul</code></td><td><code>K(x * y) = K(K(x) * K(y))</code></td><td><code>[propext, Quot.sound]</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.t2_kPrefix_collides</code></td><td><code>kPrefix d (n + 9^d * j) = kPrefix d n</code></td><td><code>[propext, Quot.sound]</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.zero_obs_preserves_address</code></td><td>Zero readout keeps <code>(k, a)</code> invariant</td><td><code>none</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+          <tr><td><code>Kidotic.V1.zero_obs_distinct_addresses</code></td><td>Muted distinct addresses stay non-equal</td><td><code>none</code></td><td><span class="badge-ok">PROVED</span></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Kidotics v0.1.0 | Pure Arithmetic &amp; Lean 4 Core | Apache-2.0
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

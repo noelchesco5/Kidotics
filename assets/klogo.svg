@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Kidotics KLOGO emblem">
+  <defs>
+    <linearGradient id="cobaltRay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="vermilionRay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+  </defs>
+  <!-- Archival paper card -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="4" />
+  <!-- Subtle concentric lap circles (Laps A = 1, 2, 3) -->
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="6 8" />
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#CBD5E1" stroke-width="2.5" />
+  <!-- 9-Hour Clock outer modular ring ticks (angles k = 1..9, 40 deg apart, 9 at top 270 deg) -->
+  <!-- k=9 (top, 0,-190) -> vermilion apex seal -->
+  <line x1="256" y1="54" x2="256" y2="82" stroke="#DC2626" stroke-width="8" stroke-linecap="round" />
+  <circle cx="256" cy="44" r="7" fill="#DC2626" />
+  <!-- k=1 (40 deg): sin=0.6428, cos=-0.7660 -->
+  <line x1="364" y1="127" x2="350" y2="144" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <!-- k=2 (80 deg): sin=0.9848, cos=-0.1736 -->
+  <line x1="421" y1="227" x2="399" y2="231" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <!-- k=3 (120 deg): sin=0.8660, cos=0.5000 -->
+  <line x1="402" y1="340" x2="383" y2="329" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round" />
+  <!-- k=4 (160 deg): sin=0.3420, cos=0.9397 -->
+  <line x1="313" y1="414" x2="306" y2="393" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <!-- k=5 (200 deg): sin=-0.3420, cos=0.9397 -->
+  <line x1="199" y1="414" x2="206" y2="393" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <!-- k=6 (240 deg): sin=-0.8660, cos=0.5000 -->
+  <line x1="110" y1="340" x2="129" y2="329" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round" />
+  <!-- k=7 (280 deg): sin=-0.9848, cos=-0.1736 -->
+  <line x1="91" y1="227" x2="113" y2="231" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <!-- k=8 (320 deg): sin=-0.6428, cos=-0.7660 -->
+  <line x1="148" y1="127" x2="162" y2="144" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Geometric K inscribed inside the ring -->
+  <!-- Upright Prussian Ink stem (axis of laps A) -->
+  <line x1="190" y1="146" x2="190" y2="366" stroke="#0F172A" stroke-width="30" stroke-linecap="round" />
+  <!-- Upper diagonal lap arm (Cobalt Blue, rising toward K=1/2) -->
+  <line x1="196" y1="262" x2="336" y2="152" stroke="url(#cobaltRay)" stroke-width="28" stroke-linecap="round" />
+  <!-- Lower diagonal modular ray (Vermilion, descending toward K=4) -->
+  <line x1="230" y1="236" x2="342" y2="364" stroke="url(#vermilionRay)" stroke-width="28" stroke-linecap="round" />
+
+  <!-- Hollow Zero-Observation Ring at the K junction (zero is observed without erasing address) -->
+  <circle cx="196" cy="256" r="19" fill="#FAFAF9" stroke="#0F172A" stroke-width="7" />
+  <circle cx="196" cy="256" r="5" fill="#1D4ED8" />
+</svg>
