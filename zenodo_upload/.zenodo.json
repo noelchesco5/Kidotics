@@ -1,5 +1,6 @@
 {
   "title": "On Counting Without a Dead Zero: Nine-Hour Modular Coordinates, Zero Observation, and Fixed-Depth Prefix Limits",
+  "doi": "10.5281/zenodo.25249730",
   "upload_type": "publication",
   "publication_type": "preprint",
   "description": "<p><strong>Have you ever wondered why we count from one to ten?</strong> Look closely at the moment ten arrives and zero walks onto the page: visually empty, yet marking a completed turn of the cycle. Ten years ago, on an evening like this one, I asked myself a simpler foundational question: what happens if counting refuses to reset through zero as an absence inside the cycle, and instead wraps the positive integers cleanly around a nine-hour dial?</p><p>This preprint develops and formally proves the foundational arithmetic of <strong>Kidotics (v0.1.0)</strong>: the nine-hour clock bijection <code>N = 9(A - 1) + K</code> on <code>{1..9} x Z_{&gt;=1}</code>, additive and multiplicative conservation under casting out nines, strict mathematical separation between a zero observational readout and underlying state retention, and the exact <code>9^d</code> pigeonhole wall on fixed-depth prefixes. All eight core theorems are machine-checked in Lean 4.32.0 core with zero Mathlib dependencies and zero <code>sorryAx</code>.</p>",

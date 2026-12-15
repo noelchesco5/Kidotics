@@ -3,6 +3,7 @@ message: "If you cite this mathematical preprint or its formal Lean 4 companion,
 type: report
 title: "On Counting Without a Dead Zero: Nine-Hour Modular Coordinates, Zero Observation, and Fixed-Depth Prefix Limits"
 version: "0.1.0"
+doi: "10.5281/zenodo.25249730"
 date-released: "2026-12-15"
 url: "https://noelchesco5.github.io/Kidotics/"
 repository-code: "https://github.com/noelchesco5/Kidotics"

@@ -1,5 +1,7 @@
 # Zenodo Deposit Bundle (`Kidotics v0.1.0` Pure Math Preprint)
 
+- **DOI:** `10.5281/zenodo.25249730` ([https://doi.org/10.5281/zenodo.25249730](https://doi.org/10.5281/zenodo.25249730))
+
 This folder holds the archival metadata, full mathematical preprint PDF, and vector figures for the initial Zenodo **Publication > Preprint** release (`v0.1.0`) of **Kidotics**.
 
 ## Included Files
