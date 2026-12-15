@@ -4,16 +4,16 @@
 
 # Kidotics (`v0.1.0`)
 
-**Nine-Hour Modular Coordinates, Zero Observation, and Prefix Limits**
+**On Counting Without a Dead Zero: Nine-Hour Modular Coordinates, Zero Observation, and Fixed-Depth Prefix Limits**
 
-*An evening question about why we count from one to ten, traced from ancient tallying and zero to a machine-checked arithmetic core in Lean 4.*
+*A pure-arithmetic proposition and preprint asking an evening question about why we count from one to ten, traced from ancient tallying and zero to a machine-checked arithmetic core in Lean 4.*
 
-[![version](https://img.shields.io/badge/release-v0.1.0-1D4ED8.svg)](zenodo_upload/CITATION.cff)
+[![type](https://img.shields.io/badge/Zenodo-Preprint%20v0.1.0-1D4ED8.svg)](zenodo_upload/Kidotics-v0.1.0-Preprint.pdf)
 [![lean](https://img.shields.io/badge/lean%204.32.0-8%20theorems%20%7C%200%20sorryAx-0F172A.svg)](lean/KidoticCore.lean)
 [![python](https://img.shields.io/badge/self--checks-6%2F6%20passing-059669.svg)](src/kidotics.py)
-[![license](https://img.shields.io/badge/license-Apache--2.0-334155.svg)](LICENSE)
+[![license](https://img.shields.io/badge/paper-CC--BY--4.0%20%7C%20code-Apache--2.0-334155.svg)](LICENSE)
 
-[Interactive Learning Portal](https://noelchesco5.github.io/Kidotics/) | [Zenodo Archive Metadata](zenodo_upload/README_ZENODO.md) | [Lean 4 Core](lean/KidoticCore.lean)
+[Full Preprint PDF](zenodo_upload/Kidotics-v0.1.0-Preprint.pdf) | [Interactive Proof Folio](https://noelchesco5.github.io/Kidotics/) | [Zenodo Archive Metadata](zenodo_upload/README_ZENODO.md) | [Lean 4 Formal Companion](lean/KidoticCore.lean)
 
 </div>
 
@@ -170,9 +170,9 @@ powershell -ExecutionPolicy Bypass -File lean/check.ps1
 Kidotics/
 |-- assets/                  # klogo SVG/PNG marks and social card
 |-- charts/                  # Deterministic SVG charts (spiral, table, pigeonhole)
-|-- docs/                    # GitHub Pages interactive learning portal
-|-- lean/                    # Lean 4.32.0 core formalization + axiom audit
-|-- src/                     # Pure-Python reference model + self-checks
-|-- zenodo_upload/           # Zenodo v0.1.0 metadata, CFF, README, and PDF note
+|-- docs/                    # GitHub Pages interactive proof folio
+|-- lean/                    # Lean 4.32.0 formal companion + axiom audit
+|-- src/                     # Pure-Python verification script + chart checks
+|-- zenodo_upload/           # Zenodo v0.1.0 preprint PDF, metadata, CFF, README
 `-- LICENSE                  # Apache-2.0
 ```

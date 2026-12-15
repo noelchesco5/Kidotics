@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it using the metadata below."
-title: "Kidotics v0.1.0: Nine-Hour Modular Coordinates, Zero Observation, and Prefix Limits"
+message: "If you cite this mathematical preprint or its formal Lean 4 companion, please use the metadata below."
+type: report
+title: "On Counting Without a Dead Zero: Nine-Hour Modular Coordinates, Zero Observation, and Fixed-Depth Prefix Limits"
 version: "0.1.0"
 date-released: "2026-12-15"
-url: "https://github.com/noelchesco5/Kidotics"
+url: "https://noelchesco5.github.io/Kidotics/"
 repository-code: "https://github.com/noelchesco5/Kidotics"
-license: Apache-2.0
+license: CC-BY-4.0
 authors:
   - family-names: "Mwalongo"
     given-names: "Emmanuel Chesco"
@@ -13,17 +14,18 @@ authors:
 keywords:
   - number-theory
   - modular-arithmetic
+  - foundations-of-arithmetic
   - casting-out-nines
   - digital-root
+  - formalized-mathematics
   - lean-4
-  - formal-verification
 abstract: |
-  Kidotics v0.1.0 presents a foundational, machine-checked study of positive
-  integer representation via the nine-hour modular coordinate bijection
-  N = 9(A - 1) + K on {1..9} x Z_{>=1}, digital-root homomorphisms under
-  addition and multiplication modulo 9, structural separation between a zero
-  observational readout and underlying coordinate state, and the exact 9^d
-  pigeonhole collision law governing fixed-depth prefix representations.
-  All eight core theorems are proved in Lean 4.32.0 core with zero Mathlib
-  dependencies and zero sorryAx, accompanied by a dependency-free Python
-  verification suite and interactive browser proofs.
+  This preprint investigates a foundational question in elementary arithmetic:
+  why decimal notation resets at ten through positional zero, and what structure
+  emerges when positive integers are indexed around a bijective nine-hour clock
+  N = 9(A - 1) + K over {1..9} x Z_{>=1}. We establish the coordinate bijection,
+  prove additive and multiplicative digital-root conservation modulo 9, formalize
+  a structural distinction between an observational zero readout and intact state
+  coordinates, and prove an exact 9^d pigeonhole collision theorem governing
+  fixed-depth prefix summaries. All eight core propositions are machine-checked
+  in Lean 4.32.0 core without external libraries.

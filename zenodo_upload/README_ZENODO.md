@@ -1,15 +1,15 @@
-# Zenodo Deposit Bundle (`Kidotics v0.1.0`)
+# Zenodo Deposit Bundle (`Kidotics v0.1.0` Pure Math Preprint)
 
-This folder holds the archival metadata, technical note PDF, and exact SVG figures for the initial Zenodo release (`v0.1.0`) of **Kidotics**.
+This folder holds the archival metadata, full mathematical preprint PDF, and vector figures for the initial Zenodo **Publication > Preprint** release (`v0.1.0`) of **Kidotics**.
 
 ## Included Files
 
-- `.zenodo.json`: Structured deposit metadata (Apache-2.0, open access).
+- `Kidotics-v0.1.0-Preprint.pdf`: Full archival mathematics paper covering the counting narrative, historical foundations of zero and casting out nines, formal definitions, complete step-by-step proofs, worked tables, vector diagrams, and Lean 4 core formalization appendix.
+- `.zenodo.json`: Zenodo Preprint metadata (`publication` / `preprint`, `CC-BY-4.0`, open access).
 - `CITATION.cff`: Machine-readable citation metadata.
-- `Kidotics-v0.1.0-Technical-Note.pdf`: Self-contained archival preprint covering history, first principles, worked examples, SVG charts, and Lean 4 core proof specifications.
-- `charts/`: High-resolution vector figures matching `README.md`.
+- `charts/`: Vector mathematical figures embedded in the preprint.
 
-## Reproduce Before Archiving
+## Companion Verification Scripts
 
 ```powershell
 python ../src/kidotics.py --charts
